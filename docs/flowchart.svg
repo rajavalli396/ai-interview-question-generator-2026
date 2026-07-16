@@ -1,0 +1,43 @@
+<svg viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow3" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="900" height="620" fill="#f8fafc"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e3a8a">Application Workflow</text>
+
+  <!-- Step boxes -->
+  <g font-size="12" fill="#1e3a8a">
+    <rect x="370" y="55" width="160" height="50" rx="25" fill="#dbeafe" stroke="#1d4ed8"/>
+    <text x="450" y="85" text-anchor="middle">Login / Register</text>
+
+    <rect x="370" y="135" width="160" height="50" rx="10" fill="#dbeafe" stroke="#1d4ed8"/>
+    <text x="450" y="165" text-anchor="middle">Select Technology</text>
+
+    <rect x="370" y="215" width="160" height="50" rx="10" fill="#dbeafe" stroke="#1d4ed8"/>
+    <text x="450" y="245" text-anchor="middle">Select Difficulty</text>
+
+    <rect x="370" y="295" width="160" height="50" rx="10" fill="#dbeafe" stroke="#1d4ed8"/>
+    <text x="450" y="325" text-anchor="middle">Enter Experience</text>
+
+    <rect x="370" y="375" width="160" height="50" rx="10" fill="#bfdbfe" stroke="#1d4ed8"/>
+    <text x="450" y="400" text-anchor="middle">Spring Boot Backend</text>
+    <text x="450" y="416" text-anchor="middle" font-size="10">builds prompt</text>
+
+    <rect x="370" y="455" width="160" height="50" rx="10" fill="#fef3c7" stroke="#d97706"/>
+    <text x="450" y="480" text-anchor="middle" fill="#92400e">Gemini AI generates</text>
+    <text x="450" y="496" text-anchor="middle" font-size="10" fill="#92400e">questions, answers, tips</text>
+
+    <rect x="370" y="535" width="160" height="50" rx="10" fill="#dcfce7" stroke="#15803d"/>
+    <text x="450" y="565" text-anchor="middle" fill="#14532d">Save to MySQL &amp; Display</text>
+  </g>
+
+  <!-- Arrows -->
+  <line x1="450" y1="105" x2="450" y2="133" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow3)"/>
+  <line x1="450" y1="185" x2="450" y2="213" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow3)"/>
+  <line x1="450" y1="265" x2="450" y2="293" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow3)"/>
+  <line x1="450" y1="345" x2="450" y2="373" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow3)"/>
+  <line x1="450" y1="425" x2="450" y2="453" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow3)"/>
+  <line x1="450" y1="505" x2="450" y2="533" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow3)"/>
+</svg>

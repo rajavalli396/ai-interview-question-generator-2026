@@ -1,0 +1,51 @@
+<svg viewBox="0 0 900 460" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="900" height="460" fill="#f8fafc"/>
+  <text x="450" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#1e3a8a">AI Interview Question Generator — Architecture</text>
+
+  <!-- Client -->
+  <rect x="40" y="70" width="180" height="90" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="130" y="105" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a8a">React Frontend</text>
+  <text x="130" y="125" text-anchor="middle" font-size="11" fill="#334155">Vite + Tailwind CSS</text>
+  <text x="130" y="141" text-anchor="middle" font-size="11" fill="#334155">Axios + JWT storage</text>
+
+  <!-- Backend -->
+  <rect x="360" y="70" width="200" height="90" rx="10" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="460" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a8a">Spring Boot Backend</text>
+  <text x="460" y="120" text-anchor="middle" font-size="11" fill="#334155">Controller → Service</text>
+  <text x="460" y="136" text-anchor="middle" font-size="11" fill="#334155">→ Repository (JPA)</text>
+  <text x="460" y="152" text-anchor="middle" font-size="11" fill="#334155">Spring Security + JWT Filter</text>
+
+  <!-- Gemini -->
+  <rect x="680" y="70" width="180" height="90" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+  <text x="770" y="105" text-anchor="middle" font-size="14" font-weight="bold" fill="#92400e">Google Gemini API</text>
+  <text x="770" y="125" text-anchor="middle" font-size="11" fill="#78350f">gemini-1.5-flash</text>
+  <text x="770" y="141" text-anchor="middle" font-size="11" fill="#78350f">generateContent</text>
+
+  <!-- MySQL -->
+  <rect x="360" y="260" width="200" height="90" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="460" y="295" text-anchor="middle" font-size="14" font-weight="bold" fill="#14532d">MySQL Database</text>
+  <text x="460" y="315" text-anchor="middle" font-size="11" fill="#166534">users</text>
+  <text x="460" y="331" text-anchor="middle" font-size="11" fill="#166534">interview_history</text>
+
+  <!-- Arrows -->
+  <line x1="220" y1="115" x2="358" y2="115" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="290" y="107" text-anchor="middle" font-size="10" fill="#1e3a8a">REST / JSON</text>
+
+  <line x1="560" y1="105" x2="678" y2="105" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="618" y="97" text-anchor="middle" font-size="10" fill="#1e3a8a">Prompt</text>
+  <line x1="678" y1="130" x2="560" y2="130" stroke="#d97706" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="618" y="145" text-anchor="middle" font-size="10" fill="#92400e">JSON reply</text>
+
+  <line x1="460" y1="160" x2="460" y2="258" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="510" y="215" text-anchor="middle" font-size="10" fill="#1e3a8a">JPA / Hibernate</text>
+
+  <!-- Security layer note -->
+  <rect x="360" y="390" width="200" height="50" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="460" y="412" text-anchor="middle" font-size="11" font-weight="bold" fill="#7f1d1d">Cross-cutting</text>
+  <text x="460" y="428" text-anchor="middle" font-size="10" fill="#7f1d1d">JWT Auth · Validation · Global Exception Handling</text>
+</svg>

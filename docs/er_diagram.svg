@@ -1,0 +1,39 @@
+<svg viewBox="0 0 800 380" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="800" height="380" fill="#f8fafc"/>
+  <text x="400" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e3a8a">Database ER Diagram</text>
+
+  <!-- users table -->
+  <rect x="80" y="70" width="220" height="200" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <rect x="80" y="70" width="220" height="34" fill="#1d4ed8"/>
+  <text x="190" y="93" text-anchor="middle" font-size="14" font-weight="bold" fill="white">users</text>
+  <text x="95" y="122" font-size="12" fill="#1e3a8a">PK  id : BIGINT</text>
+  <text x="95" y="144" font-size="12" fill="#334155">name : VARCHAR(100)</text>
+  <text x="95" y="166" font-size="12" fill="#334155">email : VARCHAR(150) UQ</text>
+  <text x="95" y="188" font-size="12" fill="#334155">password : VARCHAR(255)</text>
+  <text x="95" y="210" font-size="12" fill="#334155">role : VARCHAR(20)</text>
+  <text x="95" y="232" font-size="12" fill="#334155">created_date : DATETIME</text>
+
+  <!-- interview_history table -->
+  <rect x="480" y="70" width="250" height="260" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <rect x="480" y="70" width="250" height="34" fill="#15803d"/>
+  <text x="605" y="93" text-anchor="middle" font-size="14" font-weight="bold" fill="white">interview_history</text>
+  <text x="495" y="122" font-size="12" fill="#14532d">PK  id : BIGINT</text>
+  <text x="495" y="144" font-size="12" fill="#166534">technology : VARCHAR(100)</text>
+  <text x="495" y="166" font-size="12" fill="#166534">difficulty : VARCHAR(30)</text>
+  <text x="495" y="188" font-size="12" fill="#166534">experience : VARCHAR(30)</text>
+  <text x="495" y="210" font-size="12" fill="#166534">questions : LONGTEXT</text>
+  <text x="495" y="232" font-size="12" fill="#166534">answers : LONGTEXT</text>
+  <text x="495" y="254" font-size="12" fill="#166534">tips : LONGTEXT</text>
+  <text x="495" y="276" font-size="12" fill="#166534">created_date : DATETIME</text>
+  <text x="495" y="298" font-size="12" fill="#14532d">FK  user_id : BIGINT</text>
+
+  <!-- Relationship -->
+  <line x1="300" y1="150" x2="478" y2="150" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrow2)"/>
+  <text x="390" y="140" text-anchor="middle" font-size="12" fill="#1e3a8a">1 : N</text>
+  <text x="390" y="345" text-anchor="middle" font-size="11" fill="#64748b">One user can have many saved interview history records</text>
+</svg>
