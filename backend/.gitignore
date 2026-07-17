@@ -1,8 +1,22 @@
 target/
-.mvn/
 *.class
+
+# Environment files
 .env
+.env.*
+!.env.example
 application-local.properties
+
+# VS Code
+.vscode/
+
+# IntelliJ
 .idea/
 *.iml
+
+# Logs
+*.log
+
+# OS
 .DS_Store
+Thumbs.db
